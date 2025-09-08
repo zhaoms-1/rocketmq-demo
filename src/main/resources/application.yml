@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: rocketmq-demo
+
+rocketmq:
+  endpoint: 10.172.116.25:8081
